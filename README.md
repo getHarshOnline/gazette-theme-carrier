@@ -1,6 +1,6 @@
 # gazette-theme-carrier
 
-Carrier is the Gazette world used by RawThoughts. Work passes between people, objects and spaces while keeping its meaning. Warm stock, a technical display voice and a cool optical interior carry that change of carrier. [WORLD.md](WORLD.md) records the accepted opening, nine axes, page ranges and motifs still to draw.
+Carrier is the Gazette world used by RawThoughts. Its idea is a change of carrier: work passes between people, objects and spaces and keeps its meaning. Warm stock, a technical display voice and a cool optical interior carry that change. [WORLD.md](WORLD.md) records the accepted opening, nine axes, page ranges and motifs still to draw.
 
 [![RawThoughts Home with native Carrier motion](docs/preview.gif)](https://rawthoughts.in/)
 
@@ -10,9 +10,9 @@ The [presentation package](presentation.toml) extends `gazette-theme-base` using
 
 Bind `theme:carrier`, `theme:base` and the resources declared in `presentation.toml` in a Gazette workspace. Gazette’s `docs/theme-reference.md` describes the engine contract; Base’s `docs/start-a-world.md` describes fixture bindings and its README gives the shared verification command. This package is not a standalone site.
 
-Change values at `design-tokens`, then run its `npm run build`, `npm run capture` and `npm run check:captures`. [Token provenance](tokens/SOURCE.md) and [font provenance](fonts/SOURCE.md) record captured inputs and licences. The delivered display, reading and system faces are WOFF2 resources.
+Change values at `design-tokens`, then run its `npm run build`, `npm run capture` and `npm run check:captures`. [Token sources](tokens/SOURCE.md) and [font sources](fonts/SOURCE.md) record the captured inputs and their licences. The delivered display, reading and system faces are WOFF2 resources.
 
-Walk the film passage through each rest, reverse and interrupt it, then inspect its native still groups. Check service milestones, their common qualification and the separate product directory. Cover light and dark, normal and reduced motion, wide and handheld layouts, opened controls and print. A successful build establishes neither visual continuity nor design acceptance. Start with [AGENTS.md](AGENTS.md).
+Walk the film passage through each rest, reverse and interrupt it, then inspect its native still groups. Check the service milestones with the qualification they share, and the separate product directory. Cover light and dark, normal and reduced motion, wide and handheld layouts, opened controls and print. A successful build establishes neither visual continuity nor design acceptance. Start with [AGENTS.md](AGENTS.md).
 
 ### Run the world fixture
 

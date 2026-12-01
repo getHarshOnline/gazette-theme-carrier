@@ -16,7 +16,7 @@ Authored template selectors keep these purposes separate: `carrier/services.html
 
 `service-opening` keeps the page heading and lead in one reading path. Its optional `service-example` holds complete milestone definitions side by side at laptop width and above, then as complete title/explanation units below. The shared qualification follows the whole group across its full width, with centred text. A caption is optional and reserves no space when absent; no numbered progress, selection or automated transition is implied.
 
-Base’s `process-path` uses shared `process-step` children. The enhancement opens one step at a time and can move its original media into the wide frame; narrow layouts return media to its step. Without scripts and in print, the complete ordered account remains. Optional autoplay is off by default. The earlier drawn connector and travelling trace are retired. The service ending uses the configured discovery address and workspace labels; no address means no invented enquiry link.
+Base’s `process-path` uses shared `process-step` children. The author supplies the path label and each step's Markdown body. The enhancement opens one step at a time and can move its original media into the wide frame; narrow layouts return media to its step. Without scripts and in print, the complete ordered account remains. Optional autoplay is off by default. The earlier drawn connector and travelling trace are retired. The service ending uses the configured discovery address and workspace labels; no address means no invented enquiry link.
 
 Project entrances use Base's `page-opening`; explanations use `project-explanation` and present availability uses `project-state`. Content supplies all claims and destinations. Base's service layout retains supplied fit and terms through authored account sections and questions. Its optional `service-fit` groups a heading, terms and conditions. `work-copy` keeps introductions, instructions, terms and conditions in the shared prose flow.
 
@@ -24,7 +24,7 @@ Base's `project-explanation` supplies the shared product explanation region, wit
 
 Base owns the optional comparison, connection and proof forms described in its `docs/page-families.md`, “Fit, terms and independently owned accounts.” `work-relation` keeps a reference beside two independently owned positions; `work-connections` and `work-connection` preserve origins and referring contexts; `work-proof` keeps supplied records with their explanations. A following `work-copy` of role `conditions` qualifies the complete account. Carrier supplies their warm stock, type and optical material; it does not define a second anatomy. These are static explanations, not an implied operating interface or workflow. Content keeps ownership, sources, qualifications and destinations explicit.
 
-Ordered product explanations use Base's `process-path` with `process-step` children. The author supplies the path label and each step's Markdown body; stages retain their complete order without scripts.
+Ordered product explanations use Base's `process-path` with `process-step` children.
 
 Base's `work-proposal` supplies the shared eligible-choice/comparison/decision anatomy and reading roles. This world inherits that component and styles its native text comparison through the same optical plane as other functional controls. Authored directory components align names with summaries at wide widths and stack them in hand; title anchors retain native navigation.
 
@@ -44,7 +44,7 @@ Generated article listings inherit Base's compact `reading-list`: each entry kee
 
 `carrier/product.html`, `carrier/product-listing.html` and `carrier/services.html` inherit Base's detail, directory and service compositions. The world selectors add the existing font declarations; Base owns their shared body roles and anatomy. Content owns introductions, demonstrations, status, destinations, questions and answers. The composing workspace selects the service composition only where actual offers are supplied; templates supply no copy or offers.
 
-`carrier/product-guide.html` remains an article reading surface in Product mode, with its existing section guide. It does not acquire the product-detail body role.
+`carrier/product-guide.html` remains an article reading surface in Product mode, with its existing section guide and without the product-detail body role.
 
 ## Shared frame and focus ownership
 
@@ -62,8 +62,8 @@ The colophon inherits Base's responsive footer grid, identity measure and destin
 
 The authored account uses its source headings. Base retains a hidden document title when the body has no H1, so navigation and metadata keep the page identity.
 
-Part of [gazette-theme-carrier](../README.md).
-
 ## Performance fixture
 
-The film passage fixture selects Carrier’s frame-driven opening. Base measures forward and reverse scrolling and counts requests for the delivered canyon frames. The composing workspace chooses the served page and browser conditions. [Theme fixture](../fixtures/performance.json)
+The film passage fixture in [`fixtures/performance.json`](../fixtures/performance.json) selects Carrier’s frame-driven opening. Base measures forward and reverse scrolling and counts requests for the delivered canyon frames. The composing workspace chooses the served page and browser conditions.
+
+Part of [gazette-theme-carrier](../README.md).

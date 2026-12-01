@@ -16,7 +16,7 @@ An applied-systems and consulting publication: thesis-led essays, qualified evid
 
 ### More than cream, raster and red
 
-Warm stock, a line raster and a red accent alone would be one repeated trick. The design calls for four further qualities: a technical, mono-derived display voice; whole-unit figures with their qualifications at a large step; registered horizontal rhythm; and a sentence crossing from stock into lit emulsion at Home’s peak. The Space Grotesk display and registered rhythm are present today. The figure step is unread, and the sentence bleed is unbuilt. Raster still needs its own pitch and drawing; the cool interior belongs within the composition rather than becoming an unrelated dark card.
+Warm stock, a line raster and a red accent alone would be one repeated trick. The design calls for four further qualities: a technical, mono-derived display voice; whole-unit figures with their qualifications at a large step; registered horizontal rhythm; and a sentence crossing from stock into lit emulsion at Home’s peak. The Space Grotesk display and registered rhythm are drawn; the figure step, the sentence bleed and the raster’s own pitch and drawing are listed under [Not yet drawn](#not-yet-drawn). The cool interior belongs within the composition rather than becoming an unrelated dark card.
 
 ## The accepted opening
 
@@ -24,7 +24,7 @@ The selected film passage pairs a large statement with a concise premise at each
 
 ## Axes
 
-Type, material, current compositions and shared control recipes carry the world today. The rows below mark unfinished directions explicitly; a named token is not evidence that its proposed effect is drawn.
+Type, material, current compositions and shared control recipes carry the world today. Some rows below name a token before its effect is drawn, and each of those rows says so.
 
 | Axis | Expression and implementation | Tokens |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Type, material, current compositions and shared control recipes carry the world 
 | Optical depth | Reading uses flat stock. Functional controls use one optical plane with a thin reflected edge, transmitting the real scene where present and a controlled warm/cool ground elsewhere; no stacked translucency. Authored scenes can pass through connected occupied spaces, retaining corresponding geometry and meaningful human action. | `world.depth.planes`, `world.depth.offset`, `world.depth.blur`, `illumination.edge` |
 | Expressive motion curve | Base’s expressive roles carry damped interface timing, with an unhurried settle and no bounce. The accepted film edit owns scene motion. Coarse analog scatter resolving left to right into registered lines remains the intended movement of the undrawn registration study. | `world.motion.expressive-easing`, `world.motion.expressive-spring.*`, `world.motion.expressive-scale`, `world.motion.decay` |
 
-Accent is a deep warm red (`world.*.accent`, `world.*.focus`) for links, focus-adjacent emphasis and small marks. With accent removed the world still reads through its mono-derived display voice, warm/cool material and baseline-aligned section hierarchy. Whole-unit figure stepping remains unfinished.
+Accent is a deep warm red (`world.*.accent`, `world.*.focus`) for links, focus-adjacent emphasis and small marks. With accent removed the world still reads through its mono-derived display voice, warm/cool material and baseline-aligned section hierarchy.
 
 Scene lighting and human action follow the authored setting. Scroll can move forward and backward through coherent authored frames, preserving gesture, contact and geography. Interface emission and damped registration govern held state; they neither limit scene depth nor supply missing action.
 
@@ -58,16 +58,16 @@ Scene lighting and human action follow the authored setting. Scroll can move for
 
 | Page mode | Web-native | Mobile-native |
 | --- | --- | --- |
-| Home | connected spaces reveal how work passes between people: readable holds retain its spatial bearings | complete action and context: in hand the words sit beside the gesture rather than over it |
+| Home | connected spaces reveal how work passes between people: each readable rest keeps the passage’s spatial bearings | complete action and context: in hand the words sit beside the gesture rather than over it |
 | Reading | apparatus in the margin beside the line it supports: at a desk evidence is checked alongside the argument | a compact position mark: in hand the essay is resumed between interruptions |
 | Decision / service | comparable terms held together: a wide field supports judging an actual choice | a direct path to the supplied next action: in hand the reader who has judged fit acts at once |
 | Sequence / journey | none | a persistent previous and next part: a case account in hand is read one chapter a sitting |
 
 ## Signature surfaces
 
-Base’s `docs/page-families.md` governs component responsibilities and responsive continuity. Reading keeps corpus orientation, local tools and qualified evidence distinct within the registered rhythm. Services and intent pages carry the visitor from a recognisable problem through fit, scope and attributable proof to one supplied action; essays and independent projects retain their own endings. The current process path is Base’s ordered disclosure: one step opens at a time, with its original media alongside on wide screens and inside its step on narrow screens. Its complete ordered account survives without scripts. The earlier staged connector and travelling trace are retired.
+Base’s `docs/page-families.md` governs component responsibilities and responsive continuity. Reading keeps corpus orientation, local tools and qualified evidence distinct within the registered rhythm. Services and intent pages carry the visitor from a recognisable problem through fit, scope and attributable proof to one supplied action; essays and independent projects retain their own endings. The process path is Base’s ordered disclosure: one step opens at a time, with its original media alongside on wide screens and inside its step on narrow screens. Its complete ordered account survives without scripts. The earlier staged connector and travelling trace are retired.
 
-Baseline is the least expression a page should show; Peak is its most. The table gives design requirements, not automatic rendering controls. Proposed motifs remain unbuilt where noted.
+Baseline is the least expression a page should show; Peak is its most. The table gives design requirements, not automatic rendering controls.
 
 | Page mode | Dominant use in this world | Baseline | Peak |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ Baseline is the least expression a page should show; Peak is its most. The table
 | Index (essays, projects, tags) | Essays and tags use registered rows. Project directories use Base's Arc Carousel with the shared Folder cards: each entry keeps its native landing link, artwork and complete qualifications. Base owns selection, controls and the complete static rendition. Warm stock and the technical display voice carry the world; collection directories use the selected bookmark composition. | 1 | 2 |
 | Utility (contact, legal, error) | Complete and calm; direct contact details or strong plain controls where supplied. A task's actual action can earn an anodised inset. | 0 | 1 |
 
-Intended page-mode exception: decision for actual service, intent and cost pages, not a blanket family `project` → decision override. Independent project landings keep Product. Authored pages select `carrier/services.html` for Decision, `carrier/product.html` for Product and `carrier/practice.html` for an account in Sequence mode. These selectors leave the base family defaults intact. Product landings keep their section hierarchy inside the composed account rather than adding an article-style guide based on length.
+Decision mode is the page-mode exception for actual service, intent and cost pages; the `project` family as a whole keeps its default mode. Independent project landings keep Product. Authored pages select `carrier/services.html` for Decision, `carrier/product.html` for Product and `carrier/practice.html` for an account in Sequence mode. These selectors leave the base family defaults intact. Product landings keep their section hierarchy inside the composed account rather than adding an article-style guide based on length.
 
 The selected `carrier/collection-directory.html` uses Base’s bookmark anatomy and responsive behavior. This world supplies its material and typography; titles, premises and destinations remain complete. Ordinary article indexes retain Base’s compact reading rows.
 
@@ -114,6 +114,6 @@ The accepted passage uses authored frames. The four studies below have not been 
 
 **Let each page answer its own question.** Products explain systems, services help someone judge fit and take the supplied action, and practice accounts explain a way of working. Explicit selectors keep those purposes without turning every project into an offer. Source and referring contexts, distinct participants, an illustrative record and a decision separate from advice need their own forms; order is shown only when it matters.
 
-**Keep milestones distinct.** Completion, acceptance and billing can be different events. Each milestone keeps its definition and the group’s common qualification; the composition must not imply automatic progression between them.
+**Keep milestones distinct.** Completion, acceptance and billing can be different events. Each milestone keeps its own definition, and the group keeps the one qualification its milestones share. The composition must not imply that one milestone leads automatically to the next.
 
 **Use optical material for action and stock for reading.** One thin transmitting plane connects navigation, tools, selected previews and choices. Sustained prose keeps its stock, type and aligned rhythm. Scene invitations need sufficiently dense backing for their actual imagery; fixing that card surface must preserve the scene. Base owns shared anatomy and behavior, so repairs reach all consumers without a second implementation here.

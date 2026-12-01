@@ -6,7 +6,7 @@ Retrieved 14 October 2026 from Google Fonts CSS API for the token-selected famil
 - Space Grotesk: https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqU.woff2
   SHA-256 `a0d054c4af557de20afd6ca59f47ab353bcaec49c63ff04b6c9d39d0f8910557`. Variable Latin subset, SIL Open Font License in this directory.
 
-Font binaries live at the package root. Gazette 0.1.0 local recipe probes accept root-level WOFF2 input paths; nested logical paths currently fail the single-file recipe check. Licenses remain here.
+The font files sit at the package root because Gazette 0.1.0's local recipe probes accept root-level WOFF2 input paths; nested logical paths currently fail the single-file recipe check. The licences stay in this folder.
 
 Martian Mono variable Latin WOFF2, retrieved unchanged on 15 October 2026 from [Google Fonts](https://fonts.googleapis.com/css2?family=Martian+Mono%3Awdth%2Cwght%4075..112.5%2C100..800&display=swap); [font bytes](https://fonts.gstatic.com/s/martianmono/v6/2V0aKIcADoYhV6w87xrTKjsSBanIRWbh8g.woff2) and [SIL Open Font License](https://raw.githubusercontent.com/google/fonts/main/ofl/martianmono/OFL.txt). The licence is retained here. SHA-256: `debf9154726c626f203b2f9f1b1aa855123326ca5b7e88527f72dbf07659dbe5`.
 

@@ -67,7 +67,7 @@ arguments = { type = "object", additionalProperties = false }
 [components.film-frames]
 template = "components/film-frames.html"
 presentation_only = true
-arguments = { type = "object", additionalProperties = false, required = ["variant"], properties = { variant = { type = "string", enum = ["landscape", "portrait"], description = "Whether the enclosed frame links belong to the landscape or portrait film." } } }
+arguments = { type = "object", additionalProperties = false, required = ["variant"], properties = { variant = { type = "string", enum = ["landscape", "portrait"], description = "Whether the enclosed frame links belong to the landscape or portrait film." }, compact = { type = "boolean", description = "Select the accompanying compact AVIF frames for slower connections." } } }
 
 [components.film-still]
 template = "components/film-still.html"

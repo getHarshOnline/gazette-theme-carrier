@@ -157,13 +157,13 @@
 
 // Functional shelves share a contour and optical depth; text inside stays on one plane.
 @layer world {
-  :is(.shell__dialog,.connection-shortcuts,.view-set--text > .view-set__views,.work-connections) {
+  :is(.shell__dialog,.analytics-banner,.connection-shortcuts,.view-set--text > .view-set__views,.work-connections) {
     @include optical.layer(
       $face: color-mix(in srgb,var(--color-sheet) calc(var(--world-material-optical-fill) * 100%),transparent),
       $filter: blur(var(--world-material-optical-blur)) Saturate(var(--world-material-optical-saturation)),
       $solid: var(--color-sheet));
   }
-  :is(.connection-shortcuts,.view-set--text > .view-set__views,.work-connections) { @include optical.frame; }
+  :is(.analytics-banner,.connection-shortcuts,.view-set--text > .view-set__views,.work-connections) { @include optical.frame; }
   .connection-shortcuts { padding: var(--space-2) var(--space-4); }
   .connection-shortcuts ul { gap: var(--space-2) var(--space-5); }
   .connection-shortcuts a { @include typography.reading-face(); }

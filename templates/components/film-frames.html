@@ -1,1 +1,1 @@
-<script type="application/json" data-cinematic-frames="{{ component.arguments.variant }}">{{ component.body.link_destinations | json_script }}</script>
+<script type="application/json" data-cinematic-frames="{{ component.arguments.variant }}"{% if component.arguments.compact is defined and component.arguments.compact %} data-cinematic-compact{% endif %}>{{ component.body.link_destinations | json_script }}</script>
